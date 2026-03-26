@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🌌 Background */
+body {
+  background: linear-gradient(135deg, #020617, #0f172a, #1e293b);
+  min-height: 100vh;
+}
+
+/* 🧾 Container */
+.container {
+  max-width: 500px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* 🏷️ Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0f172a;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+/* ✏️ Input Section */
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none; /* removed lines */
+  outline: none;
+  background: #f1f5f9;
+  font-size: 14px;
+}
+
+/* 🔘 Buttons */
+button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #1d4ed8, #2563eb);
+}
+
+/* 🎯 Filters */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.filters button {
+  flex: 1;
+  margin: 0 5px;
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.filters button:hover {
+  background: #2563eb;
+  color: white;
+}
+
+/* 📋 Todo List */
+ul {
+  list-style: none;
+}
+
+/* ✨ Clean Todo Item */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8fafc;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  transition: 0.3s;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.todo-item:hover {
+  background: #e2e8f0;
+}
+
+/* 📝 Text */
+.todo-item span {
+  flex: 1;
+  cursor: pointer;
+  font-size: 15px;
+  color: #1e293b;
+}
+
+/* ✔ Completed */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* ❌ Delete Button */
+.delete-btn {
+  background: #ef4444;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .container {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  .input-box {
+    flex-direction: column;
+  }
+
+  .filters {
+    flex-direction: row;
+    gap: 6px;
+  }
+
+  button {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .todo-item {
+    padding: 10px;
+  }
+
+  .delete-btn {
+    padding: 6px 8px;
+  }
+}
